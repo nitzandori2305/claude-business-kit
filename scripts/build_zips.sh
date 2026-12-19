@@ -13,5 +13,5 @@ done
 cd ..
 zip -qr -X ../../dist/business-kit-plugin.zip .claude-plugin skills -x '*.DS_Store' '*__pycache__*'
 cd ../..
-zip -qj -X dist/business-kit-all-skills.zip dist/onboarding.zip dist/design-interview.zip dist/website-builder.zip dist/app-builder.zip dist/publish-site.zip dist/content-creator.zip dist/personal-brand.zip
+zip -qj -X dist/business-kit-all-skills.zip dist/onboarding.zip dist/design-interview.zip dist/website-builder.zip dist/app-builder.zip dist/publish-site.zip dist/content-creator.zip dist/personal-brand.zip dist/video-editor.zip
 ls -la dist

@@ -2,13 +2,13 @@
 
 > המסמך הזה נכתב בשבילך, Claude. האדם שמולך היא בעלת עסק לא טכנית. עשה בעצמך כל מה שאפשר, דבר איתה בעברית פשוטה בלשון נקבה, ובקש ממנה רק לחיצות. צעד אחד בכל פעם, ותחכה לאישור שלה.
 
-הערכה: 7 סקילים — `onboarding`, `design-interview`, `website-builder`, `app-builder`, `publish-site`, `content-creator`, `personal-brand`.
+הערכה: 8 סקילים — `onboarding`, `design-interview`, `website-builder`, `app-builder`, `publish-site`, `content-creator`, `personal-brand`, `video-editor`.
 מקור: הריפו הזה. קבצי ההתקנה: בעמוד ה-Releases של הריפו (`business-kit-plugin.zip`, וקבצי zip לכל סקיל בנפרד).
 
 קישורים ישירים (תמיד לגרסה האחרונה):
 - תוסף מלא: https://github.com/nitzandori2305/claude-business-kit/releases/latest/download/business-kit-plugin.zip
 - כל הסקילים כקבצים נפרדים: https://github.com/nitzandori2305/claude-business-kit/releases/latest/download/business-kit-all-skills.zip
-- סקיל בודד: `https://github.com/nitzandori2305/claude-business-kit/releases/latest/download/<שם-הסקיל>.zip` (onboarding, design-interview, website-builder, app-builder, publish-site, content-creator, personal-brand)
+- סקיל בודד: `https://github.com/nitzandori2305/claude-business-kit/releases/latest/download/<שם-הסקיל>.zip` (onboarding, design-interview, website-builder, app-builder, publish-site, content-creator, personal-brand, video-editor)
 
 ## שלב 1 — לזהות איפה אתה רץ (בלי לשאול אותה, אם אפשר)
 
@@ -52,7 +52,7 @@ claude plugin install business-kit@business-kit
 1. להוריד את הקובץ: שלח לה את הקישור הישיר ל-`business-kit-plugin.zip` מעמוד ה-Releases. "לחצי על הקישור — הקובץ יירד למחשב."
 2. בתפריט הצד: **Customize** או **Plugins** (תלוי בגרסה).
    - אם יש **Plugins** → **Add** → **Upload plugin** → לבחור את `business-kit-plugin.zip`.
-   - אם יש רק **Skills**: אז צריך להעלות כל סקיל בנפרד. שלח לה את הקישור ל-`business-kit-all-skills.zip`, בקש לפתוח אותו (לחיצה כפולה — ייפתחו 7 קבצי zip), ואז לכל אחד: **Skills** → **+** → **Create skill** / **Upload a skill** → לבחור קובץ. שבע פעמים, ותגיד לה בכל פעם כמה נשארו.
+   - אם יש רק **Skills**: אז צריך להעלות כל סקיל בנפרד. שלח לה את הקישור ל-`business-kit-all-skills.zip`, בקש לפתוח אותו (לחיצה כפולה — ייפתחו 8 קבצי zip), ואז לכל אחד: **Skills** → **+** → **Create skill** / **Upload a skill** → לבחור קובץ. שמונה פעמים, ותגיד לה בכל פעם כמה נשארו.
 3. אם ההעלאה נכשלת בגלל הרשאה: **Settings** → **Capabilities** → להפעיל **Code execution and file creation** ("יצירה ועריכה של קבצים"), ולנסות שוב.
 4. בסוף: לוודא שהסקילים מופיעים ופעילים (מתג דולק ליד כל אחד).
 5. להמליץ ליצור Project בשם "העסק שלי" ולהתחיל ממנו את כל השיחות על העסק (ההסבר המלא נמצא בסקיל onboarding). שיחה חדשה בתוך ה-Project, ושם לכתוב "בוא נתחיל".

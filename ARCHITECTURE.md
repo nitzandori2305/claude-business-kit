@@ -9,11 +9,12 @@ One source tree, two delivery formats.
 .claude-plugin/marketplace.json        marketplace (repo root) → points to plugins/business-kit
 plugins/business-kit/
   .claude-plugin/plugin.json
-  skills/<skill>/SKILL.md              5 skills, each self-contained
+  skills/<skill>/SKILL.md              8 skills, each self-contained
   skills/<skill>/references/*.md       loaded on demand (progressive disclosure)
   skills/<skill>/references/_shared/   COPIES of shared/ (generated, do not edit)
   skills/website-builder/assets/site-template/   static HTML/CSS starter
   skills/website-builder/scripts/check_site.py   stdlib-only QA gate
+  skills/video-editor/scripts/*.py     ffmpeg + Pillow video helpers (cut, captions, loudness)
 shared/                                single source for cross-skill knowledge
 scripts/sync_shared.sh                 copies shared/ into every skill
 scripts/build_zips.sh                  dist/*.zip (per-skill + one plugin zip)
@@ -42,3 +43,5 @@ onboarding if it is missing. Where the profile lives depends on the app:
 `website-builder` writes `העסק-שלי/אתר/`; `publish-site` deploys that folder.
 `personal-brand` appends a "סיפור ומותג" section to the profile; `content-creator`
 reads it.
+`video-editor` records how she edits in the profile and works in
+`העסק-שלי/סרטונים/<name>/`; captions are drawn with Pillow (no libass needed).

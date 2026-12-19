@@ -1,6 +1,6 @@
 # ערכת פתיחה ל-Claude לעסק קטן
 
-שבעה סקילים בעברית שהופכים את Claude לשותף לעסק: מכירים את העסק, בונים אתר, מעלים אותו לאינטרנט, כותבים תוכן לרשתות ומחדדים את המותג האישי.
+שמונה סקילים בעברית שהופכים את Claude לשותף לעסק: מכירים את העסק, בונים אתר, מעלים אותו לאינטרנט, כותבים תוכן לרשתות, עורכים סרטונים ומחדדים את המותג האישי.
 נבנתה לבעלות עסקים של סדנאות, יצירה ועבודה פנימית, ומתאימה לכל עסק שירות קטן.
 
 | סקיל              | מה הוא עושה                                                                           |
@@ -10,6 +10,7 @@
 | `website-builder` | אתר בעברית: סדנאות, וואטסאפ, טופס, נגישות, פרטיות, תקנון, SEO. תצוגה מקדימה ותיקונים. |
 | `publish-site`    | העלאה ל-Vercel (דרך GitHub, או ישירות מהצ'אט), כולל כתובת משלך.                       |
 | `app-builder` | אפליקציות קטנות: שאלון "איזו סדנה מתאימה לך", טופס הרשמה, כרטיסיות תרגול, שובר מתנה. |
+| `video-editor` | עריכת סרטונים: מברר איך היא עורכת היום (CapCut וכו'), ואז מדריך באפליקציה שלה או עורך בעצמו על המחשב — חיתוך שתיקות, כתוביות עבריות, אנכי, סאונד. |
 | `content-creator` | פוסטים, קרוסלות, רילס, סטוריז ולוח תוכן שבועי — בקול שלך.                             |
 | `personal-brand`  | סיפור, ערכים, קהל, עמודי תוכן, ביו והצגה עצמית.                                       |
 
@@ -21,7 +22,7 @@
 
 - **Claude Code:** `/plugin marketplace add nitzandori2305/claude-business-kit` ואז `/plugin install business-kit@business-kit`
 - **Claude Desktop / Cowork:** Plugins → Add marketplace → `nitzandori2305/claude-business-kit` → Install
-- **claude.ai:** מעמוד ה-Releases להוריד את `business-kit-plugin.zip` → Plugins → Upload plugin. בגרסאות שיש בהן רק Skills: `business-kit-all-skills.zip` → להעלות כל אחד משבעת הקבצים ב-Skills → Upload a skill. צריך להפעיל Settings → Capabilities → Code execution and file creation.
+- **claude.ai:** מעמוד ה-Releases להוריד את `business-kit-plugin.zip` → Plugins → Upload plugin. בגרסאות שיש בהן רק Skills: `business-kit-all-skills.zip` → להעלות כל אחד משמונת הקבצים ב-Skills → Upload a skill. צריך להפעיל Settings → Capabilities → Code execution and file creation.
 
 ## לפיתוח
 
