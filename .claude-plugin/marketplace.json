@@ -1,0 +1,12 @@
+{
+  "name": "business-kit",
+  "description": "ערכת פתיחה ל-Claude לבעלי עסקים קטנים: אתר, תוכן ומותג אישי",
+  "owner": { "name": "business-kit" },
+  "plugins": [
+    {
+      "name": "business-kit",
+      "source": "./plugins/business-kit",
+      "description": "ראיון היכרות, בניית אתר, פרסום ל-Vercel, תוכן לרשתות ומותג אישי — בעברית"
+    }
+  ]
+}

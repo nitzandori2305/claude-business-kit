@@ -1,0 +1,15 @@
+{
+  "name": "business-kit",
+  "version": "1.0.0",
+  "description": "ערכת פתיחה לבעלי עסקים קטנים: ראיון היכרות, ראיון עיצוב, בניית אתר ואפליקציות קטנות, פרסום, תוכן לרשתות ומותג אישי",
+  "keywords": [
+    "hebrew",
+    "small-business",
+    "website",
+    "instagram",
+    "personal-brand"
+  ],
+  "author": {
+    "name": "business-kit"
+  }
+}
